@@ -1,2 +1,1 @@
-# Google AdMob app-ads.txt placeholder — replace pub-0000000000000000 with your real AdMob Publisher ID before production release
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-6038879854024460, DIRECT, f08c47fec0942fa0
